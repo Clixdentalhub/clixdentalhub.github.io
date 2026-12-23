@@ -98,8 +98,11 @@ document.getElementById('approve-yes').onclick=()=>{
 };
 document.getElementById('approve-no').onclick=()=>{
   const box=document.getElementById('change-comment');
-  box.classList.add('visible');
-  box.focus();
+  if(!box.classList.contains('visible')){
+    box.classList.add('visible');
+    box.focus();
+    return;
+  }
   const comment=box.value.trim();
   openMailto('Select Digital Dental Lab - Plug Us In email: Changes requested', comment||'Changes requested.');
 };
