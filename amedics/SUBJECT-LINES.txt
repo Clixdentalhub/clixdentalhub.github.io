@@ -1,0 +1,39 @@
+AMEDICS CLINIC: 8 NEW-LEAD EMAILS
+Subject lines and preview text (kept outside the email HTML)
+
+Email-01-acne-scar-consultation.html (Campaign 1, Acne Scarring (UltraClear))
+Subject: Your Acne Scar Consultation at Amedics Clinic
+Preview text: No two acne scars are the same. Start with a Bespoke Skin Scan and a personalised treatment plan.
+
+Email-02-pigmentation-assessment.html (Campaign 2, Pigmentation (UltraClear))
+Subject: See the Pigmentation the Mirror Can't Show
+Preview text: Dark spots are only part of the picture. Your Bespoke Skin Scan can reveal pigmentation beneath the surface.
+
+Email-03-laser-coring-ultraclear.html (Campaign 3, Laser Coring by UltraClear)
+Subject: Laser Coring by UltraClear, Performed Only by Doctors
+Preview text: Not ready for a facelift? Explore non-surgical skin tightening with Laser Coring by UltraClear.
+
+Email-04-hair-scalp-assessment.html (Campaign 4, Non-Surgical Hair Restoration)
+Subject: More Shedding, Less Volume? Start With a Scalp Scan
+Preview text: A doctor-led hair and scalp assessment can help you understand what may be behind the change.
+
+Email-05-8-point-non-surgical-facelift.html (Campaign 5, 8-Point Non-Surgical Facelift)
+Subject: Refreshed, Not Redefined: The 8-Point Non-Surgical Facelift
+Preview text: A personalised approach to facial balance and natural-looking definition, without surgery.
+
+Email-06-non-surgical-eye-rejuvenation.html (Campaign 6, Non-Surgical Eye Rejuvenation)
+Subject: Considering Under-Eye Treatment?
+Preview text: Sagging skin, eye bags and dark circles may need different approaches. Start with a full eye-area assessment.
+
+Email-07-total-neck-rejuvenation.html (Campaign 7, Total Neck Rejuvenation (Sculptra + Morpheus8))
+Subject: Crepey Neck Skin? Discover Total Neck Rejuvenation
+Preview text: How Sculptra and Morpheus8 work together for non-surgical neck rejuvenation.
+
+Email-08-bespoke-skin-scan.html (Campaign 8, Bespoke Skin Scan)
+Subject: Lasers or Injectables? Scan First
+Preview text: Not sure where to start? Start with a personalised skin assessment and a doctor-led Bespoke Skin Scan.
+
+Notes
+- Each subject and preview text is based on the approved ad copy and the headline on the approved campaign image.
+- The preview text is already set as the hidden preheader in each email's HTML. If you change a preview text, update the preheader to match.
+- Subjects and preview text are kept outside the visible email body.
